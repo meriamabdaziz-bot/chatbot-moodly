@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moodly — A little space for your feelings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="side-panel">
+      <div class="brand"><span class="brand-mark">♡</span><span>Moodly</span></div>
+      <div class="side-intro">
+        <span class="eyebrow">YOUR LITTLE SAFE SPACE</span>
+        <h1>Feel it.<br>Say it. <span>Let it out.</span></h1>
+        <p>Whatever is on your mind, you can start here.</p>
+      </div>
+      <div class="mood-card">
+        <p class="card-title">How are you feeling?</p>
+        <p class="card-subtitle">Tap a mood to start talking</p>
+        <div class="mood-grid">
+          <button class="mood-choice" data-mood="happy"><span>😊</span><small>Happy</small></button>
+          <button class="mood-choice" data-mood="sad"><span>🥺</span><small>Sad</small></button>
+          <button class="mood-choice" data-mood="anxious"><span>😰</span><small>Anxious</small></button>
+          <button class="mood-choice" data-mood="angry"><span>😤</span><small>Angry</small></button>
+          <button class="mood-choice" data-mood="tired"><span>😴</span><small>Tired</small></button>
+          <button class="mood-choice" data-mood="love"><span>🥰</span><small>Love</small></button>
+        </div>
+      </div>
+      <div class="side-note"><span>✦</span> No judgment here. Just a little kindness.</div>
+    </aside>
+
+
+    <main class="chat-panel">
+      <header class="chat-header">
+        <div class="bot-avatar">♡</div>
+        <div class="bot-details"><h2>Moodly</h2><p><span class="online-dot"></span> Here to listen</p></div>
+        <button id="clearChat" class="clear-button" title="Start a new conversation">↻ <span>New chat</span></button>
+      </header>
+      <section id="chatMessages" class="chat-messages" aria-live="polite">
+        <div class="date-label">TODAY</div>
+        <div class="message-row bot-row">
+          <div class="mini-avatar">♡</div>
+          <div class="message-wrap"><div class="bubble bot-bubble">Hi, lovely soul 🌷 I'm Moodly. You can tell me what's on your mind, even if it's just an emoji. How are you feeling today?</div><time>Just now</time></div>
+        </div>
+      </section>
+      <div class="suggestion-area">
+        <span class="suggestion-label">QUICK START</span>
+        <div class="suggestions">
+          <button class="suggestion" data-text="I had a good day 😊">A good day ☀️</button>
+          <button class="suggestion" data-text="I feel a little sad today 🥺">Feeling low 🥺</button>
+          <button class="suggestion" data-text="I'm stressed and overwhelmed 😰">I'm overwhelmed 🌧️</button>
+        </div>
+      </div>
+      <form id="chatForm" class="chat-input-area">
+        <input id="messageInput" type="text" autocomplete="off" maxlength="500" placeholder="Share what's on your mind..." aria-label="Your message">
+        <button class="send-button" type="submit" aria-label="Send message">➤</button>
+      </form>
+      <p class="footer-note">A gentle reminder: you don't have to have it all figured out. <span>♡</span></p>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
